@@ -1,66 +1,36 @@
-# Smart CV Builder — Easy CV BD | স্মার্ট সিভি বিল্ডার
+# Smart CV Builder Bangladesh — স্মার্ট সিভি বিল্ডার
 
-**Smart CV builder for Bangladesh job seekers.** Build a modern, professional CV with Easy CV BD using a smart step-by-step form, live preview and PDF download. This repository is a public demo and guide only — no source code, no copied site code.
+ফাঁকা পেজ দেখে কোথা থেকে শুরু করবেন ভাবছেন? Easy CV BD-এর **Smart CV Builder** ধাপে ধাপে প্রশ্ন করে আপনার তথ্য সাজিয়ে দেয় — Personal, Education, Experience, Skills ও Preview, মোট পাঁচ ধাপেই আধুনিক professional CV তৈরি।
 
-**বাংলাদেশের চাকরিপ্রার্থীদের জন্য স্মার্ট সিভি বিল্ডার।** Easy CV BD-র স্মার্ট ধাপে ধাপে ফর্ম, লাইভ প্রিভিউ ও PDF ডাউনলোড দিয়ে আধুনিক প্রফেশনাল সিভি তৈরি করুন। এই রিপোজিটরি শুধু পাবলিক ডেমো ও গাইড — কোনো সোর্স কোড বা কপি করা সাইট কোড নেই।
+👉 **[Smart CV তৈরি শুরু করুন](https://easycvbd.com/smart_cv.php)**
 
-## Live tool / লাইভ টুল
+## পাঁচ ধাপের সহজ ফর্ম
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/smart_cv.php**
+1. **Personal** — ছবি (zoom ঠিক করা যায়), নাম, পদবি, যোগাযোগ, LinkedIn ও professional summary
+2. **Education** — প্রতিষ্ঠান, ডিগ্রি, পাশের সাল ও ফলাফল
+3. **Experience** — কোম্পানি, পদ, মেয়াদ ও কাজের বিবরণ; fresher হলে internship/project
+4. **Skills** — দক্ষতা ও ভাষা আলাদা তালিকায়, সঙ্গে আগ্রহের বিষয়
+5. **Preview** — চূড়ান্ত রূপ দেখে template বদলে **PDF download**
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## বিশেষ সুবিধা
 
-## Features (English)
+- **Template যেকোনো সময় বদলানো যায়** — তথ্য হারায় না, design শুধু নতুন করে সাজে
+- **Live preview** — লেখার সঙ্গে সঙ্গে A4 পৃষ্ঠায় ফলাফল দেখা যায়
+- **আগের তথ্য মনে থাকে** — একই ব্রাউজারে আবার এলে পূরণ করা তথ্য ফিরে পাওয়া যায়
+- **Print-ready PDF** — সরাসরি আবেদনে পাঠানোর উপযোগী
 
-- Smart step-by-step CV building form
-- Modern professional templates with live preview
-- Sections for summary, education, experience, skills and references
-- Suitable for freshers and experienced professionals
-- Download as print-ready PDF
-- Works on mobile and computer
+## কার জন্য উপযোগী
 
-## ফিচারসমূহ (বাংলা)
+Fresher, শিক্ষার্থী ও অভিজ্ঞ professional — যাঁরা Word-এ format না মিলিয়ে দ্রুত একটি আধুনিক **CV template Bangladesh** অনুযায়ী তৈরি করতে চান। সরকারি ধাঁচের বিস্তারিত ফরম্যাট লাগলে [Normal CV Maker](https://easycvbd.com/normal_cv_bd.php) দেখুন।
 
-- স্মার্ট ধাপে ধাপে সিভি তৈরির ফর্ম
-- লাইভ প্রিভিউসহ আধুনিক প্রফেশনাল টেমপ্লেট
-- সামারি, শিক্ষা, অভিজ্ঞতা, দক্ষতা ও রেফারেন্স সেকশন
-- ফ্রেশার ও অভিজ্ঞ — সবার জন্য উপযোগী
-- প্রিন্ট-রেডি PDF ডাউনলোড
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**Template বদলালে তথ্য মুছে যাবে?**
+না, তথ্য ঠিক থাকে — শুধু design বদলে যায়।
 
-1. Open the live smart CV builder. / লাইভ স্মার্ট সিভি বিল্ডার খুলুন।
-2. Fill each step: personal info, education, experience, skills. / প্রতিটি ধাপ পূরণ করুন: ব্যক্তিগত তথ্য, শিক্ষা, অভিজ্ঞতা, দক্ষতা।
-3. Preview and adjust your CV. / প্রিভিউ দেখে ঠিক করুন।
-4. Download the PDF. / PDF ডাউনলোড করুন।
+**তৈরির পর CV যাচাই করা যাবে?**
+হ্যাঁ, [ATS Checker](https://easycvbd.com/tools/ats-checker.php) দিয়ে score দেখে নিন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live preview is on the live tool page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ প্রিভিউ উপরের লাইভ টুল পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-smart cv builder, smart resume builder bangladesh, modern cv template bd, professional cv maker, স্মার্ট সিভি বিল্ডার, আধুনিক সিভি টেমপ্লেট, প্রফেশনাল সিভি তৈরি, অনলাইন রেজুমে বিল্ডার, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Who is the smart CV builder for?** Freshers, students and professionals in Bangladesh who want a modern CV quickly.
-
-**Can I preview before downloading?** Yes, the live preview updates as you fill the form.
-
-**Can I download a PDF?** Yes, a print-ready PDF.
-
-**Does this repo contain source code?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**স্মার্ট সিভি বিল্ডার কাদের জন্য?** বাংলাদেশের ফ্রেশার, শিক্ষার্থী ও প্রফেশনালদের জন্য, যারা দ্রুত আধুনিক সিভি চান।
-
-**ডাউনলোডের আগে প্রিভিউ দেখা যাবে কি?** হ্যাঁ, ফর্ম পূরণের সাথে সাথে লাইভ প্রিভিউ আপডেট হয়।
-
-**PDF ডাউনলোড করা যাবে কি?** হ্যাঁ, প্রিন্ট-রেডি PDF।
-
-**এই রিপোতে কি সোর্স কোড আছে?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — smart CV, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
